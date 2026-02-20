@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="icon" href="https://raw.githubusercontent.com/c37gp/image-ico-site-de-georappel/refs/heads/main/favicon.ico" type="image/x-icon">
+        <!-- Favicon pour les appareils Apple -->
+    <link rel="apple-touch-icon" sizes="180x180" href="https://i.imghos.co/VHiBljCc.png">
+
+    <!-- Favicon pour les navigateurs modernes -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://i.imghos.co/tEMDRbtJ.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://i.imghos.co/ROCLCYsZ.png">
+
+    <!-- Favicon pour les écrans haute résolution -->
+    <link rel="icon" type="image/png" sizes="192x192" href="https://i.imghos.co/epZzCVoi.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="https://i.imghos.co/-cssjCim.png">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      body{
+        background-color: beige;
+      }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GéoRappel - Présentation</title>
+    <style>
+/* Réinitialisation et styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Barre de navigation noire */
+nav {
+    background-color: black;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Permet aux boutons de passer à la ligne sur mobile */
+}
+
+/* Boutons de navigation */
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+nav button:hover {
+    background-color: #333;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 100px 20px 20px; /* Marge supérieure pour éviter la superposition avec la barre de navigation */
+    min-height: 100vh;
+    display: none;
+}
+
+section.active {
+    display: block;
+}
+
+/* Contenu des sections */
+.content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 2rem;
+}
+
+p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* Adaptation pour les écrans mobiles */
+@media (max-width: 768px) {
+    nav button {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Adaptation des images (si vous en ajoutez) */
+img {
+    max-width: 100%;
+    height: auto;
+}
+    </style>
+</head>
+<body>
+    <!-- Barre de navigation noire avec 4 boutons -->
+    <nav>
+        <button onclick="showSection('section1')">Accueil</button>
+        <button onclick="showSection('section2')">Télécharger</button>
+        <button onclick="showSection('section3')">Comment l'utiliser</button>
+        <button onclick="showSection('section4')">L'origine de mon idée</button>
+    </nav>
+
+    <!-- Section 1 -->
+    <section id="section1" class="active">
+        <div class="content">
+            <h2>Accueil</h2>
+            <h1>Qu'est-ce que GéoRappel ?</h1>
+            <h3>GéoRappel est une application de rappels géolocalisés. Plusieurs fonctions vous seront à disposition : rappel récurrent, horaires* et plus encore !</h3>
+            <p>*Horaires : les rappels ne sonneront que dans les horaires choisis (ex. 09h à 11h : même approchés, les rappels ne sonneront pas en dehors de ces horaires (pendant, si).).</p>
+        </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section id="section2">
+        <div class="content">
+            <h2>Télécharger</h2>
+            <h3>En développement, revenez plus tard pour la télécharger !</h3>
+        </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section id="section3">
+        <div class="content">
+            <h2>Comment l'utiliser</h2>
+            <h3>En développement, revenez plus tard !</h3>
+        </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section id="section4">
+        <div class="content">
+            <h2>L'origine de mon idée</h2>
+            <h3>Mon idée m'est venue tout petit. Ma mère oubliait souvent de faire quelque chose en arrivant à destination. Alors, c'est là sue j'ai eu cette idée (je ne savais pas comment faire, j'ai commencé près de 4-5 ans après avoir eu l'idée).</h3>
+        </div>
+    </section>
+
+    <script>
+        // Fonction pour afficher une section et masquer les autres
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+</body>
+  </html>
